@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@theme {
+  --color-coffee-brown: #3e2723;
+  --color-coffee-light: #efebe9;
+  --color-coffee-medium: #795548;
+}
+
+body {
+  @apply bg-coffee-light text-coffee-brown;
+}
